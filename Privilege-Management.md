@@ -16,5 +16,22 @@
 
 'SELECT username FROM dba_users;'
 
+'CREATE USER USERTEST IDENTIFIED BY USERTEST;'
+
+# go back to cdb#root
+
+'ALTER SESSION SET CONTAINER = CDB$ROOT;'
+
+# common user create in CDB$ROOT
+
+'CREATE USER C##USERTEST IDENTIFIED BY usertest;'
+
+'grant create session to c##USERTEST;'
+
+'select GRANTEE,PRIVILEGE from cdb_sys_privs where GRANTEE like 'C##USERTEST';'
+
+<img width="1344" height="175" alt="image" src="https://github.com/user-attachments/assets/3faaecd8-87d2-463a-8b52-204c55dd425b" />
+
+
 
 
