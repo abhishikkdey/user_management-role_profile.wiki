@@ -28,10 +28,13 @@
 
 'grant create session to c##USERTEST;'
 
+CDB level grant:
+
 'select GRANTEE,PRIVILEGE from cdb_sys_privs where GRANTEE like 'C##USERTEST';'
 
 <img width="1344" height="175" alt="image" src="https://github.com/user-attachments/assets/3faaecd8-87d2-463a-8b52-204c55dd425b" />
 
+# Common grants will be only applicable for particular user present in both CDB & PDB as well.
 
 
 
